@@ -3,7 +3,7 @@
 ヴィクトリアン調のデザインで、ケーキのデコレーションを3Dで試せるブラウザアプリです。
 スマホ(縦画面)での操作を中心に作っています。
 
-A browser-based 3D cake decoration planner with a Victorian look, designed mainly for phones. Includes Christmas and Halloween themed decorations.
+A browser-based 3D cake decoration planner with a Victorian look, designed mainly for phones. Includes Christmas and Halloween themed decorations, and a Japanese / English language switch (top-right button).
 
 ## できること / Features
 
@@ -17,6 +17,7 @@ A browser-based 3D cake decoration planner with a Victorian look, designed mainl
 - ケーキを切り替えても、ロール型と丸型それぞれのデコレーションを覚えていて、戻すと復活
 - 作業中のデザインの自動保存(同じ端末・ブラウザ内)
 - デザインの保存と比較、カードにしてPNG保存(「Happy Halloween!」などの文言)
+- 日本語 / English の切り替え(右上のボタン。初回はブラウザの言語で自動判定、選んだ言語は記憶)
 - BGM(アプリ内で合成)
 
 ## メモ / Notes
